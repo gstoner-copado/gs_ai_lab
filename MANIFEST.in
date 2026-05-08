@@ -1,0 +1,2 @@
+recursive-include GS_AI_LAB *
+recursive-include pyarmor_runtime_000000 *
